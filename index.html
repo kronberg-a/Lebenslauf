@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aliaksandr Safronenka — Curriculum Vitae</title>
+  <meta name="description" content="Formelles akademisches Dossier und Lebenslauf von Aliaksandr Safronenka (Heinrich-Hertz-Gymnasium Berlin)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <!-- Mobiler Kopf (nur < 1040px) -->
+  <header class="mobile-bar">
+    <span class="mobile-bar__brand">ALIAKSANDR SAFRONENKA</span>
+    <div class="mobile-bar__controls">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="lang-toggle__btn is-active" data-lang="de" aria-pressed="true">DE</button>
+        <span class="lang-toggle__sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-toggle__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="action-link" id="printBtnMobile">PDF</button>
+    </div>
+  </header>
+
+  <!-- Haupt-Layout: Fixierte Schweizer Index-Spalte links + Monografie-Spalte rechts -->
+  <div class="folio-shell" id="folioShell">
+    <aside class="index-rail" aria-label="Dokumentennavigation">
+      <div class="index-rail__top">
+        <div class="doc-stamp">
+          <span class="mono-xs">DOSSIER NO. AS-2026</span>
+          <span class="mono-xs" id="readingPct">00%</span>
+        </div>
+        <div class="hairline-draw"></div>
+        <a href="#profil" class="rail-identity">
+          <span class="rail-identity__name">Aliaksandr<br />Safronenka</span>
+          <span class="rail-identity__sub" id="railSub">Heinrich-Hertz-Gymnasium<br />Berlin · Klasse 10</span>
+        </a>
+      </div>
+
+      <nav class="rail-nav" aria-label="Kapitel">
+        <a href="#profil" class="rail-nav__item is-active" data-nav="profil">
+          <span class="rail-nav__roman">I.</span>
+          <span class="rail-nav__label">Profil</span>
+        </a>
+        <a href="#bildung" class="rail-nav__item" data-nav="bildung">
+          <span class="rail-nav__roman">II.</span>
+          <span class="rail-nav__label">Werdegang</span>
+        </a>
+        <a href="#wettbewerbe" class="rail-nav__item" data-nav="wettbewerbe">
+          <span class="rail-nav__roman">III.</span>
+          <span class="rail-nav__label">Wettbewerbsregister</span>
+        </a>
+        <a href="#projekte" class="rail-nav__item" data-nav="projekte">
+          <span class="rail-nav__roman">IV.</span>
+          <span class="rail-nav__label">Projekte</span>
+        </a>
+        <a href="#kompetenzen" class="rail-nav__item" data-nav="kompetenzen">
+          <span class="rail-nav__roman">V.</span>
+          <span class="rail-nav__label">Kompetenzen</span>
+        </a>
+      </nav>
+
+      <div class="index-rail__bottom">
+        <div class="rail-progress" aria-hidden="true">
+          <div class="rail-progress__fill" id="railProgressFill"></div>
+        </div>
+
+        <div class="rail-tools">
+          <div class="lang-toggle" role="group" aria-label="Sprache wählen / Select language">
+            <button type="button" class="lang-toggle__btn is-active" data-lang="de" aria-pressed="true">DE</button>
+            <span class="lang-toggle__sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-toggle__btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="action-link" id="printBtn">PDF / Drucken</button>
+        </div>
+
+        <div class="rail-contact">
+          <a href="mailto:kronberg.personal@gmail.com">kronberg.personal@gmail.com</a>
+          <a href="https://github.com/kronberg-a" target="_blank" rel="noopener noreferrer">github.com/kronberg-a ↗</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Rechte Hauptspalte (Akademische Monografie) -->
+    <main class="monograph">
+      <!-- ==================== I. PROFIL ==================== -->
+      <section id="profil" class="chapter chapter--hero">
+        <div class="chapter-head">
+          <span class="mono-xs">SECTION I</span>
+          <span class="mono-xs" id="heroEyebrow">CURRICULUM VITAE · AKADEMISCHES DOSSIER</span>
+        </div>
+        <div class="hairline-draw"></div>
+
+        <h1 class="monograph-title">
+          <span class="clip-line"><span class="clip-line__inner">Aliaksandr Safronenka</span></span>
+        </h1>
+
+        <p class="monograph-role reveal-wipe" id="heroRole"></p>
+        <p class="monograph-statement reveal-wipe" style="--delay: 90ms;" id="heroStatement"></p>
+
+        <!-- Formelle Stammdaten-Tabelle -->
+        <dl class="ledger-meta reveal-wipe" style="--delay: 160ms;" id="dossierMeta"></dl>
+
+        <!-- Monochromes Kennzahlen-Register -->
+        <div class="metric-ledger" id="metricLedger" aria-label="Zentrale Kennzahlen"></div>
+      </section>
+
+      <!-- ==================== II. WERDEGANG & NOTENENTWICKLUNG ==================== -->
+      <section id="bildung" class="chapter">
+        <div class="chapter-head reveal-wipe">
+          <span class="mono-xs">SECTION II</span>
+          <span class="mono-xs" id="eduKicker">AKADEMISCHER WERDEGANG</span>
+        </div>
+        <div class="hairline-scroll"></div>
+
+        <div class="chapter-intro-grid reveal-wipe">
+          <h2 class="chapter-title" id="eduTitle">Schulbildung &amp; Leistungsentwicklung</h2>
+          <p class="chapter-lead" id="eduIntro"></p>
+        </div>
+
+        <!-- Präzisions-Notenkurve mit Fadenkreuz-Tracking -->
+        <div class="chart-block reveal-wipe" id="gradeBlock">
+          <div class="chart-block__head">
+            <div>
+              <span class="mono-xs" id="gradeKicker">MITTELSTUFE · HEINRICH-HERTZ-GYMNASIUM</span>
+              <h3 class="chart-block__title" id="gradeTitle">Notenentwicklung: Ø 2,0 → Ø 1,2</h3>
+            </div>
+            <div class="chart-readout" id="gradeReadout">
+              <span class="mono-xs" id="gradeReadoutTerm">KLASSE 9.2</span>
+              <span class="chart-readout__val" id="gradeReadoutVal">1,2</span>
+            </div>
+          </div>
+
+          <div class="chart-stage" id="gradeChartWrap"></div>
+
+          <div class="chart-block__foot">
+            <span class="mono-xs" id="gradeDeltaText">VERÄNDERUNG: −0,8 NOTENPUNKTE</span>
+            <span class="chart-note" id="gradeNoteText"></span>
+          </div>
+        </div>
+
+        <!-- Akademische Chronologie (Tabellarisch) -->
+        <div class="chrono-list" id="educationList"></div>
+      </section>
+
+      <!-- ==================== III. WETTBEWERBSREGISTER ==================== -->
+      <section id="wettbewerbe" class="chapter">
+        <div class="chapter-head reveal-wipe">
+          <span class="mono-xs">SECTION III</span>
+          <span class="mono-xs" id="compKicker">WETTBEWERBE &amp; AUSZEICHNUNGEN</span>
+        </div>
+        <div class="hairline-scroll"></div>
+
+        <div class="chapter-intro-grid reveal-wipe">
+          <h2 class="chapter-title" id="compTitle">Wettbewerbsregister</h2>
+          <p class="chapter-lead" id="compIntro"></p>
+        </div>
+
+        <!-- Monochromes Filter-Register mit gleitender 2px-Unterstreichung -->
+        <div class="registry-controls reveal-wipe">
+          <div class="tab-strip" role="tablist" id="filterBar">
+            <div class="tab-strip__rule" id="filterRule" aria-hidden="true"></div>
+          </div>
+          <div class="registry-status">
+            <span class="mono-xs" id="registryCount"></span>
+            <span class="registry-hint" id="registryHint">Eintrag anklicken für vollständige Einordnung</span>
+          </div>
+        </div>
+
+        <!-- Tabellenkopf -->
+        <div class="registry-header" aria-hidden="true">
+          <span class="mono-xs" id="colDate">ZEITRAUM</span>
+          <span class="mono-xs" id="colEvent">WETTBEWERB / AUSZEICHNUNG</span>
+          <span class="mono-xs" id="colResult">ERGEBNIS</span>
+          <span class="mono-xs"></span>
+        </div>
+
+        <!-- Dynamisches Register -->
+        <div class="registry-list" id="registryList"></div>
+      </section>
+
+      <!-- ==================== IV. PROJEKTE ==================== -->
+      <section id="projekte" class="chapter">
+        <div class="chapter-head reveal-wipe">
+          <span class="mono-xs">SECTION IV</span>
+          <span class="mono-xs" id="projKicker">SOFTWAREENTWICKLUNG &amp; QUANTITATIVE FORSCHUNG</span>
+        </div>
+        <div class="hairline-scroll"></div>
+
+        <div class="chapter-intro-grid reveal-wipe">
+          <h2 class="chapter-title" id="projTitle">Eigene Projekte</h2>
+          <p class="chapter-lead" id="projIntro"></p>
+        </div>
+
+        <div class="monograph-projects" id="projectsList"></div>
+      </section>
+
+      <!-- ==================== V. KOMPETENZEN & PROFIL ==================== -->
+      <section id="kompetenzen" class="chapter chapter--last">
+        <div class="chapter-head reveal-wipe">
+          <span class="mono-xs">SECTION V</span>
+          <span class="mono-xs" id="skillsKicker">SPRACHEN &amp; INTERESSEN</span>
+        </div>
+        <div class="hairline-scroll"></div>
+
+        <h2 class="chapter-title reveal-wipe" id="skillsTitle">Sprachen &amp; Persönliches Profil</h2>
+
+        <div class="skills-split">
+          <div class="lang-ledger reveal-wipe" id="langLedger">
+            <div class="sub-head">
+              <span class="mono-xs" id="langHeadKicker">SPRACHKENNTNISSE</span>
+              <span class="mono-xs" id="langHeadSub">4 SPRACHEN</span>
+            </div>
+            <div class="lang-rows" id="languagesList"></div>
+          </div>
+
+          <div class="interest-matrix" id="interestsList"></div>
+        </div>
+
+        <footer class="doc-footer">
+          <div class="hairline-scroll"></div>
+          <div class="doc-footer__row">
+            <span class="mono-xs" id="footerMeta">ALIAKSANDR SAFRONENKA · HEINRICH-HERTZ-GYMNASIUM BERLIN</span>
+            <a href="#profil" class="mono-xs doc-footer__top" id="footerTop">↑ NACH OBEN</a>
+          </div>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <!-- ==================== ARCHIVALISCHES LESE-PANEL (RIGHT DRAWER) ==================== -->
+  <div class="drawer-scrim" id="drawerScrim" aria-hidden="true"></div>
+  <aside
+    class="archival-drawer"
+    id="archivalDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="drawerTitle"
+  >
+    <div class="drawer-topbar">
+      <div class="drawer-topbar__meta">
+        <span class="mono-xs" id="drawerIndex">01 / 29</span>
+        <span class="drawer-sep" aria-hidden="true">—</span>
+        <span class="mono-xs" id="drawerCategory"></span>
+      </div>
+      <div class="drawer-topbar__actions">
+        <button type="button" class="drawer-btn" id="drawerPrev" aria-label="Vorheriger Eintrag" title="Vorheriger (←)">←</button>
+        <button type="button" class="drawer-btn" id="drawerNext" aria-label="Nächster Eintrag" title="Nächster (→)">→</button>
+        <button type="button" class="drawer-btn drawer-btn--close" id="drawerClose" aria-label="Schließen (Esc)">ESC ×</button>
+      </div>
+    </div>
+
+    <div class="drawer-scroll" id="drawerScroll">
+      <div class="drawer-stage" id="drawerStage">
+        <div class="drawer-meta-line">
+          <span class="mono-xs" id="drawerDate"></span>
+          <span class="mono-xs" id="drawerTier"></span>
+        </div>
+
+        <h2 class="drawer-title" id="drawerTitle"></h2>
+        <div class="drawer-location" id="drawerLocation"></div>
+
+        <div class="drawer-result-box" id="drawerBadge"></div>
+
+        <p class="drawer-summary" id="drawerSummary"></p>
+
+        <div class="drawer-rule" style="--r-delay: 80ms;"></div>
+
+        <section class="analysis-block" style="--a-delay: 110ms;">
+          <div class="analysis-block__head">
+            <span class="mono-xs">01</span>
+            <h3 id="drawerPillar1">Bedeutung für die Entwicklung</h3>
+          </div>
+          <p id="drawerImportance"></p>
+        </section>
+
+        <div class="drawer-rule" style="--r-delay: 160ms;"></div>
+
+        <section class="analysis-block" style="--a-delay: 190ms;">
+          <div class="analysis-block__head">
+            <span class="mono-xs">02</span>
+            <h3 id="drawerPillar2">Anspruch &amp; Selektivität</h3>
+          </div>
+          <p id="drawerChallenge"></p>
+        </section>
+
+        <div class="drawer-rule" style="--r-delay: 240ms;"></div>
+
+        <section class="analysis-block analysis-block--key" style="--a-delay: 270ms;">
+          <div class="analysis-block__head">
+            <span class="mono-xs">03</span>
+            <h3 id="drawerPillar3">Einordnung der Leistung</h3>
+          </div>
+          <p id="drawerImpact"></p>
+        </section>
+      </div>
+    </div>
+  </aside>
+
+  <script type="module" src="js/app.js?v=2"></script>
+</body>
+</html>
