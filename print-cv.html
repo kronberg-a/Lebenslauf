@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aliaksandr Safronenka — Lebenslauf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 15mm 16mm 16mm 16mm;
+    }
+
+    :root {
+      --bg: #ffffff;
+      --subtle: #fafafa;
+      --ink: #0a0a0a;
+      --ink-2: #333333;
+      --ink-3: #666666;
+      --rule: #dcdcdc;
+      --font-serif: 'EB Garamond', Georgia, serif;
+      --font-sans: 'IBM Plex Sans', -apple-system, sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 9.2pt;
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mono-xs {
+      font-family: var(--font-mono);
+      font-size: 7pt;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Kopfbereich */
+    .doc-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 5pt;
+      border-bottom: 1pt solid var(--ink);
+      margin-bottom: 14pt;
+    }
+
+    .doc-title {
+      margin: 0 0 4pt;
+      font-family: var(--font-serif);
+      font-size: 30pt;
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+    }
+
+    .doc-role {
+      margin: 0 0 8pt;
+      font-size: 9.8pt;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .doc-statement {
+      margin: 0 0 14pt;
+      font-size: 8.9pt;
+      color: var(--ink-2);
+      max-width: 96%;
+    }
+
+    /* Stammdaten */
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 0.75pt solid var(--rule);
+      margin: 0 0 14pt;
+    }
+
+    .meta-row {
+      display: grid;
+      grid-template-columns: 74pt 1fr;
+      gap: 6pt;
+      padding: 4.5pt 0;
+      border-bottom: 0.75pt solid var(--rule);
+      font-size: 8.4pt;
+    }
+
+    .meta-row:nth-child(odd) {
+      padding-right: 12pt;
+    }
+
+    .meta-row:nth-child(even) {
+      padding-left: 12pt;
+      border-left: 0.75pt solid var(--rule);
+    }
+
+    .meta-row dt {
+      font-family: var(--font-mono);
+      font-size: 6.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-3);
+    }
+
+    .meta-row dd {
+      margin: 0;
+      color: var(--ink);
+    }
+
+    /* Kennzahlen */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1pt solid var(--ink);
+      border-bottom: 1pt solid var(--ink);
+      margin-bottom: 18pt;
+    }
+
+    .kpi-cell {
+      padding: 9pt 8pt;
+      border-right: 0.75pt solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 2pt;
+    }
+
+    .kpi-cell:last-child {
+      border-right: none;
+    }
+
+    .kpi-val {
+      font-family: var(--font-serif);
+      font-size: 20pt;
+      font-weight: 500;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-lbl {
+      font-size: 7.6pt;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .kpi-sub {
+      font-family: var(--font-mono);
+      font-size: 6.2pt;
+      color: var(--ink-3);
+    }
+
+    /* Sektionen */
+    .sec {
+      margin-bottom: 18pt;
+    }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 4pt;
+      border-bottom: 1pt solid var(--ink);
+      margin-bottom: 10pt;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .sec-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 15.5pt;
+      font-weight: 500;
+      line-height: 1.1;
+    }
+
+    /* Notenkurve */
+    .chart-box {
+      border: 0.75pt solid var(--rule);
+      background: var(--subtle);
+      padding: 10pt 12pt;
+      margin-bottom: 12pt;
+      break-inside: avoid;
+    }
+
+    .chart-box__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 6pt;
+    }
+
+    .chart-box__title {
+      font-family: var(--font-serif);
+      font-size: 11.5pt;
+      font-weight: 500;
+    }
+
+    .chart-box__delta {
+      font-family: var(--font-mono);
+      font-size: 7pt;
+      border: 0.75pt solid var(--ink);
+      padding: 2pt 6pt;
+      background: #ffffff;
+    }
+
+    .chart-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Schulbildung */
+    .edu-list {
+      border-top: 0.75pt solid var(--rule);
+    }
+
+    .edu-row {
+      display: grid;
+      grid-template-columns: 95pt 1fr;
+      gap: 12pt;
+      padding: 7.5pt 0;
+      border-bottom: 0.75pt solid var(--rule);
+      break-inside: avoid;
+    }
+
+    .edu-period {
+      font-family: var(--font-mono);
+      font-size: 7.2pt;
+      color: var(--ink);
+    }
+
+    .edu-loc {
+      font-size: 7.4pt;
+      color: var(--ink-3);
+      margin-top: 2pt;
+    }
+
+    .edu-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8pt;
+    }
+
+    .edu-inst {
+      font-family: var(--font-serif);
+      font-size: 11.5pt;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .edu-badge {
+      font-family: var(--font-mono);
+      font-size: 6.6pt;
+      padding: 1.5pt 5pt;
+      border: 0.75pt solid var(--ink);
+      white-space: nowrap;
+    }
+
+    .edu-sub {
+      margin: 1.5pt 0 3pt;
+      font-size: 8.1pt;
+      font-weight: 500;
+      color: var(--ink-2);
+    }
+
+    .edu-desc {
+      margin: 0;
+      font-size: 8.1pt;
+      color: var(--ink-3);
+    }
+
+    /* Wettbewerbsregister */
+    .cat-group {
+      margin-bottom: 13pt;
+    }
+
+    .cat-group__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 4pt 0;
+      border-bottom: 0.75pt solid var(--ink);
+      margin-bottom: 2pt;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .cat-group__title {
+      font-family: var(--font-serif);
+      font-size: 12pt;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .ach-row {
+      display: grid;
+      grid-template-columns: 58pt 1fr 122pt;
+      gap: 10pt;
+      padding: 6pt 0;
+      border-bottom: 0.6pt solid var(--rule);
+      align-items: baseline;
+      break-inside: avoid;
+    }
+
+    .ach-date {
+      font-family: var(--font-mono);
+      font-size: 7.2pt;
+      color: var(--ink-3);
+    }
+
+    .ach-title {
+      font-family: var(--font-serif);
+      font-size: 10.6pt;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.18;
+    }
+
+    .ach-loc {
+      font-size: 7.5pt;
+      color: var(--ink-3);
+      margin-left: 4pt;
+      font-family: var(--font-sans);
+      font-weight: 400;
+    }
+
+    .ach-note {
+      margin: 2pt 0 0;
+      font-size: 7.9pt;
+      color: var(--ink-2);
+      line-height: 1.4;
+    }
+
+    .ach-res {
+      font-family: var(--font-mono);
+      font-size: 7pt;
+      text-align: right;
+      color: var(--ink);
+    }
+
+    .ach-row--top .ach-res {
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 2.5pt;
+    }
+
+    /* Projekte */
+    .proj-item {
+      display: grid;
+      grid-template-columns: 24pt 1fr;
+      gap: 10pt;
+      padding: 8.5pt 0;
+      border-bottom: 0.75pt solid var(--rule);
+      break-inside: avoid;
+    }
+
+    .proj-idx {
+      font-family: var(--font-mono);
+      font-size: 7.8pt;
+      color: var(--ink-3);
+      padding-top: 2pt;
+    }
+
+    .proj-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8pt;
+    }
+
+    .proj-name {
+      font-family: var(--font-serif);
+      font-size: 12.2pt;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .proj-meta {
+      font-family: var(--font-mono);
+      font-size: 6.8pt;
+      color: var(--ink-3);
+    }
+
+    .proj-tag {
+      margin: 1.5pt 0 4pt;
+      font-size: 8.3pt;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .proj-desc {
+      margin: 0 0 4pt;
+      font-size: 8.1pt;
+      color: var(--ink-2);
+    }
+
+    .proj-tech {
+      font-family: var(--font-mono);
+      font-size: 6.8pt;
+      color: var(--ink-3);
+    }
+
+    /* Kompetenzen & Sprachen */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 18pt;
+      break-inside: avoid;
+    }
+
+    .lang-list {
+      display: grid;
+      gap: 7pt;
+    }
+
+    .lang-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.2pt;
+      margin-bottom: 2.5pt;
+    }
+
+    .lang-lvl {
+      font-family: var(--font-mono);
+      font-size: 6.9pt;
+      color: var(--ink-3);
+    }
+
+    .lang-bar {
+      height: 2pt;
+      background: var(--rule);
+    }
+
+    .lang-fill {
+      height: 100%;
+      background: var(--ink);
+    }
+
+    .int-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8pt 12pt;
+    }
+
+    .int-item h4 {
+      margin: 0 0 2pt;
+      font-family: var(--font-serif);
+      font-size: 10.2pt;
+      font-weight: 600;
+    }
+
+    .int-item p {
+      margin: 0;
+      font-size: 7.8pt;
+      color: var(--ink-2);
+    }
+
+    /* Abschlusszeile */
+    .doc-sign {
+      margin-top: 16pt;
+      padding-top: 8pt;
+      border-top: 0.75pt solid var(--ink);
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 7pt;
+      color: var(--ink-3);
+      break-inside: avoid;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="module">
+    import {
+      PROFILE,
+      GRADE_PROGRESSION,
+      EDUCATION,
+      CATEGORIES,
+      ACHIEVEMENTS,
+      PROJECTS,
+      LANGUAGES,
+      INTERESTS
+    } from './js/data.js';
+
+    const fmtGpa = (v) => v.toFixed(1).replace('.', ',');
+
+    function buildGradeSvg() {
+      const W = 740, H = 170, padL = 52, padR = 40, padT = 28, padB = 28;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+      const yFor = (g) => padT + ((g - 1.0) / 1.2) * plotH;
+      const xFor = (i) => padL + (i / (GRADE_PROGRESSION.length - 1)) * plotW;
+
+      const done = GRADE_PROGRESSION.map((g, i) => ({ ...g, i })).filter((d) => d.gpa !== null);
+      const pts = done.map((d) => ({ ...d, x: xFor(d.i), y: yFor(d.gpa) }));
+      const path = pts.map((p, idx) => `${idx === 0 ? 'M' : 'L'} ${p.x} ${p.y}`).join(' ');
+
+      const pending = GRADE_PROGRESSION.map((g, i) => ({ ...g, i })).filter((d) => d.gpa === null);
+      let pendingSvg = '';
+      if (pending.length) {
+        const last = pts[pts.length - 1];
+        const px = xFor(pending[0].i);
+        pendingSvg = `
+          <line x1="${last.x}" y1="${last.y}" x2="${px}" y2="${last.y}" stroke="#b0b0b0" stroke-width="1.1" stroke-dasharray="3 3" />
+          <rect x="${px - 3.5}" y="${last.y - 3.5}" width="7" height="7" fill="#ffffff" stroke="#888888" stroke-width="1.1" />
+          <text x="${px}" y="${last.y - 11}" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#666666">laufend</text>
+        `;
+      }
+
+      const hGrid = [1.0, 1.4, 1.8, 2.2].map((g) => {
+        const y = yFor(g);
+        return `
+          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e6e6e6" stroke-width="0.9" />
+          <text x="${padL - 10}" y="${y + 3}" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#666666">${fmtGpa(g)}</text>
+        `;
+      }).join('');
+
+      const xTicks = GRADE_PROGRESSION.map((g, i) => {
+        const x = xFor(i);
+        return `
+          <line x1="${x}" y1="${padT}" x2="${x}" y2="${H - padB}" stroke="#f0f0f0" stroke-width="0.8" />
+          <text x="${x}" y="${H - 8}" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="${g.gpa === null ? '#888' : '#333'}">${g.term}</text>
+        `;
+      }).join('');
+
+      const nodes = pts.map((p, idx) => `
+        <rect x="${p.x - 3.5}" y="${p.y - 3.5}" width="7" height="7" fill="${idx === pts.length - 1 ? '#0a0a0a' : '#ffffff'}" stroke="#0a0a0a" stroke-width="1.4" />
+        <text x="${idx === 0 ? p.x + 8 : p.x}" y="${p.y - 11}" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="500" fill="#0a0a0a">${fmtGpa(p.gpa)}</text>
+      `).join('');
+
+      return `<svg class="chart-svg" viewBox="0 0 ${W} ${H}">${xTicks}${hGrid}<path d="${path}" fill="none" stroke="#0a0a0a" stroke-width="1.7" />${pendingSvg}${nodes}</svg>`;
+    }
+
+    const chessFirst = ACHIEVEMENTS.filter((a) => a.category === 'chess' && a.isFirstPlace).length;
+    const top5 = ACHIEVEMENTS.filter((a) => a.isTop5National).length;
+    const latestGpa = [...GRADE_PROGRESSION].reverse().find((g) => g.gpa !== null)?.gpa ?? 1.2;
+
+    const categoryGroups = CATEGORIES.filter((c) => c.id !== 'all').map((cat) => {
+      const items = ACHIEVEMENTS.filter((a) => a.category === cat.id).sort((a, b) => b.sortKey - a.sortKey);
+      return `
+        <div class="cat-group">
+          <div class="cat-group__head">
+            <h3 class="cat-group__title">${cat.label}</h3>
+            <span class="mono-xs">${String(items.length).padStart(2, '0')} EINTRÄGE</span>
+          </div>
+          ${items.map((it) => `
+            <div class="ach-row ${it.tier === 'national' || it.isFirstPlace ? 'ach-row--top' : ''}">
+              <span class="ach-date">${it.date}</span>
+              <div>
+                <div class="ach-title">${it.title}<span class="ach-loc">· ${it.location}</span></div>
+                <p class="ach-note">${it.explanation.impact}</p>
+              </div>
+              <span class="ach-res">${it.badge.split('·')[0].trim()}<br />${it.shortMetric}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }).join('');
+
+    document.getElementById('root').innerHTML = `
+      <header class="doc-top">
+        <span class="mono-xs">DOSSIER NO. AS-2026 · CURRICULUM VITAE</span>
+        <span class="mono-xs">HEINRICH-HERTZ-GYMNASIUM BERLIN</span>
+      </header>
+
+      <h1 class="doc-title">${PROFILE.name}</h1>
+      <p class="doc-role">${PROFILE.role}</p>
+      <p class="doc-statement">${PROFILE.statement}</p>
+
+      <dl class="meta-grid">
+        <div class="meta-row"><dt>Schule</dt><dd>${PROFILE.school}</dd></div>
+        <div class="meta-row"><dt>Geboren</dt><dd>${PROFILE.birthDate}, ${PROFILE.birthPlace}</dd></div>
+        <div class="meta-row"><dt>Wohnort</dt><dd>${PROFILE.location}</dd></div>
+        <div class="meta-row"><dt>Telefon</dt><dd>${PROFILE.phone}</dd></div>
+        <div class="meta-row"><dt>E-Mail</dt><dd>${PROFILE.email}</dd></div>
+        <div class="meta-row"><dt>GitHub</dt><dd>${PROFILE.githubHandle}</dd></div>
+      </dl>
+
+      <div class="kpi-grid">
+        <div class="kpi-cell">
+          <span class="kpi-val">${String(chessFirst).padStart(2, '0')}</span>
+          <span class="kpi-lbl">Erste Plätze im Schach</span>
+          <span class="kpi-sub">6× Berliner Meister · 2× Open</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-val">${String(top5).padStart(2, '0')}</span>
+          <span class="kpi-lbl">Top-5 Bund / Land</span>
+          <span class="kpi-sub">Mathe, Schach &amp; Forschung</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-val">${fmtGpa(latestGpa)}</span>
+          <span class="kpi-lbl">Aktueller Zeugnis-Ø</span>
+          <span class="kpi-sub">Steigerung von 2,0 auf 1,2</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-val">${String(ACHIEVEMENTS.length).padStart(2, '0')}</span>
+          <span class="kpi-lbl">Dokumentierte Erfolge</span>
+          <span class="kpi-sub">Vollständig eingeordnet</span>
+        </div>
+      </div>
+
+      <section class="sec">
+        <div class="sec-head">
+          <h2 class="sec-title">I. Schulbildung &amp; Leistungsentwicklung</h2>
+          <span class="mono-xs">AKADEMISCHER WERDEGANG</span>
+        </div>
+
+        <div class="chart-box">
+          <div class="chart-box__head">
+            <span class="chart-box__title">Notenentwicklung Mittelstufe (HHG): Ø 2,0 → Ø 1,2</span>
+            <span class="chart-box__delta">VERÄNDERUNG: −0,8 NOTENPUNKTE</span>
+          </div>
+          ${buildGradeSvg()}
+        </div>
+
+        <div class="edu-list">
+          ${EDUCATION.map((e) => `
+            <div class="edu-row">
+              <div>
+                <div class="edu-period">${e.period}</div>
+                <div class="edu-loc">${e.location}</div>
+              </div>
+              <div>
+                <div class="edu-head">
+                  <h3 class="edu-inst">${e.institution}</h3>
+                  <span class="edu-badge">${e.highlight}</span>
+                </div>
+                <p class="edu-sub">${e.subtitle}</p>
+                <p class="edu-desc">${e.details}</p>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head">
+          <h2 class="sec-title">II. Wettbewerbsregister &amp; Auszeichnungen</h2>
+          <span class="mono-xs">${ACHIEVEMENTS.length} DOKUMENTIERTE EINTRÄGE</span>
+        </div>
+        ${categoryGroups}
+      </section>
+
+      <section class="sec">
+        <div class="sec-head">
+          <h2 class="sec-title">III. Software-, Web- &amp; Quantitative Projekte</h2>
+          <span class="mono-xs">${PROFILE.githubHandle}</span>
+        </div>
+        ${PROJECTS.map((p, i) => `
+          <div class="proj-item">
+            <span class="proj-idx">${String(i + 1).padStart(2, '0')}</span>
+            <div>
+              <div class="proj-head">
+                <h3 class="proj-name">${p.name}</h3>
+                <span class="proj-meta">${p.context} · ${p.status}</span>
+              </div>
+              <p class="proj-tag">${p.tagline}</p>
+              <p class="proj-desc">${p.description}</p>
+              <div class="proj-tech">${p.tech.join(' / ')} · ${p.url}</div>
+            </div>
+          </div>
+        `).join('')}
+      </section>
+
+      <section class="sec">
+        <div class="sec-head">
+          <h2 class="sec-title">IV. Sprachen &amp; Persönliches Profil</h2>
+          <span class="mono-xs">VIERSPRACHIGKEIT &amp; INTERESSEN</span>
+        </div>
+        <div class="skills-grid">
+          <div class="lang-list">
+            ${LANGUAGES.map((l) => `
+              <div>
+                <div class="lang-top">
+                  <span>${l.name}</span>
+                  <span class="lang-lvl">${l.level === l.label ? l.level : `${l.level} · ${l.label}`}</span>
+                </div>
+                <div class="lang-bar"><div class="lang-fill" style="width:${l.percent}%"></div></div>
+              </div>
+            `).join('')}
+          </div>
+          <div class="int-grid">
+            ${INTERESTS.map((it) => `
+              <div class="int-item">
+                <h4>${it.title}</h4>
+                <p>${it.text}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      </section>
+
+      <footer class="doc-sign">
+        <span>BERLIN, DEZEMBER 2026</span>
+        <span>ALIAKSANDR SAFRONENKA · ${PROFILE.email}</span>
+      </footer>
+    `;
+  </script>
+</body>
+</html>
