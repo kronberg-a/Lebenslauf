@@ -649,7 +649,7 @@ function renderProjects(visibleNow = false) {
         <span class="proj-entry__idx">${String(i + 1).padStart(2, '0')}</span>
         <div>
           <div class="proj-entry__head">
-            <h3 class="proj-entry__name">${p.name}</h3>
+            <h3 class="proj-entry__name"><a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.name} ↗</a></h3>
             <span class="proj-entry__status">${p.context} · ${p.status}</span>
           </div>
           <p class="proj-entry__tagline">${p.tagline}</p>
