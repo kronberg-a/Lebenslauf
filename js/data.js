@@ -917,7 +917,7 @@ export const PROJECTS = [
     status: 'Live · chesslines.de',
     url: 'https://chesslines.de/',
     repoUrl: 'https://github.com/kronberg-a/Chesslines',
-    urlLabel: 'chesslines.de öffnen',
+    urlLabel: 'Chesslines öffnen',
     tech: ['JavaScript', 'Node.js', 'Stockfish Engine', 'Chess.js', 'Chessboard.js', 'PWA'],
     description:
       'Eine produktive, frei zugängliche Web-Plattform zum systematischen Erstellen, Speichern und Trainieren eigener Schach-Eröffnungsrepertoires. Verbindet eigene Turniererfahrung mit praktischer Softwareentwicklung inklusive integrierter Stockfish-Bewertung und Live-Evaluationsleiste.',
