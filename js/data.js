@@ -894,14 +894,14 @@ export const PROJECTS = [
   {
     id: 'integram',
     name: 'Integram',
-    tagline: 'Interaktive Lern-App für Hochschulmathematik (Calculus 1–3)',
-    context: 'Teil des Projekts „Calculus-Stern“',
+    tagline: 'Interaktive Offline-Lernapp für Analysis, Geometrie, Lineare Algebra, Stochastik & Mathe*',
+    context: 'Open-Source Web- & Android-App',
     status: 'Web / PWA & Native Android (Capacitor)',
-    url: 'https://github.com/kronberg-a',
-    urlLabel: 'Auf GitHub ansehen',
+    url: 'https://github.com/kronberg-a/Integram',
+    urlLabel: 'Repository öffnen',
     tech: ['TypeScript', 'React', 'Vite', 'Capacitor', 'KaTeX', 'Canvas / SVG / WebGL'],
     description:
-      'Eine offline-fähige Lern-App im interaktiven Brilliant-Stil für Analysis / Calculus 1, 2 und 3. Statt starrer Texte vermittelt Integram mathematische Konzepte über Einstiegsprobleme, lückenlose code- und vektorbasierte Beweis-Animationen, ein durchsuchbares Nachschlagewerk (Spickzettel) sowie ein eigenes Mastery-, Spaced-Repetition- und Schwächen-Radar-System.',
+      'Eine offline-fähige Lern-App im interaktiven Brilliant-Stil für fortgeschrittene Mathematik (Analysis / Calculus 1–3, Geometrie, Lineare Algebra, Stochastik & Mathe*). Statt starrer Texte vermittelt Integram mathematische Konzepte über Einstiegsprobleme, lückenlose code- und vektorbasierte Beweis-Animationen, ein durchsuchbares Nachschlagewerk (Spickzettel) sowie ein eigenes Mastery-, Spaced-Repetition- und Schwächen-Radar-System.',
     highlights: [
       'Mathematische Beweis- & Funktionsanimationen direkt per Canvas, SVG, WebGL und lokalem KaTeX',
       'Komplett offline-fähig mit lokaler Fortschritts- und Mastery-Persistenz',

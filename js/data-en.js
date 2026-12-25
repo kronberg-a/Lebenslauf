@@ -951,14 +951,14 @@ export const PROJECTS_EN = [
   {
     id: 'integram',
     name: 'Integram',
-    tagline: 'Interactive Learning App for University-Level Calculus (Calculus 1–3)',
-    context: 'Part of the “Calculus-Stern” Project',
+    tagline: 'Interactive Offline Learning App for Calculus, Geometry, Linear Algebra, Probability & Advanced Math',
+    context: 'Open-Source Web & Android App',
     status: 'Web / PWA & Native Android (Capacitor)',
-    url: 'https://github.com/kronberg-a',
-    urlLabel: 'View on GitHub',
+    url: 'https://github.com/kronberg-a/Integram',
+    urlLabel: 'Open Repository',
     tech: ['TypeScript', 'React', 'Vite', 'Capacitor', 'KaTeX', 'Canvas / SVG / WebGL'],
     description:
-      'An offline-first learning app in the interactive style of Brilliant for university Calculus 1, 2, and 3. Instead of static text, Integram teaches concepts via motivating problems, code- and vector-based proof animations, a searchable cheat-sheet reference, and built-in mastery, spaced-repetition, and weakness-radar tracking.',
+      'An offline-first learning app in the interactive style of Brilliant for advanced mathematics (Calculus 1–3, Geometry, Linear Algebra, Probability & Mathe*). Instead of static text, Integram teaches concepts via motivating problems, code- and vector-based proof animations, a searchable cheat-sheet reference, and built-in mastery, spaced-repetition, and weakness-radar tracking.',
     highlights: [
       'Mathematical proof and function animations rendered via Canvas, SVG, WebGL, and local KaTeX',
       'Fully offline-capable with local progress and mastery persistence',
