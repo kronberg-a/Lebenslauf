@@ -30,7 +30,7 @@ const UI_DE = {
     projekte: 'Projekte',
     kompetenzen: 'Kompetenzen'
   },
-  printBtn: 'PDF / Drucken',
+  printBtn: 'Lebenslauf (PDF)',
   heroEyebrow: 'CURRICULUM VITAE · AKADEMISCHES DOSSIER',
   metaLabels: {
     school: 'Schule',
@@ -102,7 +102,7 @@ const FORMAL_UI_EN = {
     projekte: 'Projects',
     kompetenzen: 'Competencies'
   },
-  printBtn: 'PDF / Print',
+  printBtn: 'CV (PDF)',
   heroEyebrow: 'CURRICULUM VITAE · ACADEMIC DOSSIER',
   metaLabels: UI_EN.metaLabels,
   kpis: {
@@ -791,9 +791,6 @@ function init() {
   hasBooted = true;
   setupDrawer();
   setupScrollTelemetry();
-
-  document.getElementById('printBtn').addEventListener('click', () => window.print());
-  document.getElementById('printBtnMobile').addEventListener('click', () => window.print());
 }
 
 document.addEventListener('DOMContentLoaded', init);
