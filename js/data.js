@@ -910,12 +910,12 @@ export const PROJECTS = [
   },
   {
     id: 'chesslines',
-    name: 'chesslines.de',
+    name: 'Chesslines',
     tagline: 'Kostenloser interaktiver Schach-Eröffnungstrainer mit Engine-Analyse',
     context: 'Veröffentlichte Webanwendung',
     status: 'Live · chesslines.de',
     url: 'https://chesslines.de/',
-    repoUrl: 'https://github.com/kronberg-a/chesslines.de',
+    repoUrl: 'https://github.com/kronberg-a/Chesslines',
     urlLabel: 'chesslines.de öffnen',
     tech: ['JavaScript', 'Node.js', 'Stockfish Engine', 'Chess.js', 'Chessboard.js', 'PWA'],
     description:
